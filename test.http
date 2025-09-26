@@ -1,0 +1,2 @@
+### Get Service
+GET http://localhost:4004/odata/v4/my/myfootbar(msg='ABC')
